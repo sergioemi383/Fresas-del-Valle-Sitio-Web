@@ -1,0 +1,134 @@
+:root {
+    --verde: #005f23;
+    --rojo: #87000e;
+    --crema: #f9e6d7;
+    --rosa: #dda8b0;
+}
+
+.hero {
+    background: var(--verde);
+    padding: 30px 0;
+}
+
+.img-box {
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    border-radius: 15px;
+    background: var(--rosa);
+}
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.productos h2 {
+    color: var(--rojo);
+}
+.producto-card {
+    background: var(--crema);
+    border-radius: 10px;
+}
+.producto-img {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: var(--rosa);
+    border-radius: 10px;
+}
+.producto-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.precio {
+    color: var(--rojo);
+    font-weight: bold;
+}
+
+.promo-card {
+    background: var(--crema);
+    border-radius: 10px;
+}
+.promo-img {
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background: var(--rosa);
+    border-radius: 10px;
+}
+.promo-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.testimonios {
+    background: var(--verde);
+}
+.test-card {
+    background: white;
+    border-radius: 10px;
+    color: var(--rojo);
+}
+
+.btn-redes {
+    background: var(--rojo);
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+.btn-redes:hover {
+    background: var(--verde);
+    color: white;
+}
+
+.contact-form {
+    background: var(--crema);
+    border-radius: 12px;
+}
+
+.btn-contact {
+    background: var(--rojo);
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+    border-radius: 30px;
+}
+
+.btn-contact:hover {
+    background: var(--verde);
+    color: white;
+}
+
+.contacto h2 {
+    color: var(--rojo);
+}
+
+.ubicacion {
+    background: var(--rosa);
+    color: var(--rojo);
+}
+
+.mapa-container {
+    width: 100%;
+    max-width: 900px;
+    height: 350px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    background: white;
+}
+
+.mapa-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.footer {
+    background: var(--verde);
+    color: white;
+}
